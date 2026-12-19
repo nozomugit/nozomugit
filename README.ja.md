@@ -28,4 +28,19 @@
 
 また、エネルギー分野では、電力需要データの欠落が[住宅の屋根に設置する太陽光発電設備の容量選択](https://github.com/nozomugit/pv-calendar-sampling)にどう影響するかを研究しています。
 
+## 主な受賞・学術活動
+
+- **[Prix Ars Electronica 2026](https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/)** — 《AIが消し去る声》でDigital Humanity部門のHonorary Mentionを受賞
+- **NeurIPS 2026** — Creative AI Trackでポスター発表、パネル「Who Gets to Shape Culture?」に登壇
+- **AIES 2026** — プログラム委員
+
+## 研究所属・学歴
+
+- 東京科学大学 研究員
+- 理化学研究所 元客員研究員
+- 東京藝術大学大学院 美術研究科 先端芸術表現専攻 修士（美術）
+- 慶應義塾大学 総合政策学部卒業
+
+## お問い合わせ
+
 モデルが何の警告も出さずに入力の一部を捨ててしまう事例に出会った方は、ぜひ、現象を再現できる小さな例を[ウェブサイト](https://nozomukubota.com/)からお寄せください。
