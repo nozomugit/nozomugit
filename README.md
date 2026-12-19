@@ -4,11 +4,13 @@
 
 Artist and AI researcher based in Tokyo · [Selected works and CV](https://nozomukubota.com/)
 
-**When a system reports silence, how can we tell whether the room was quiet?**
+**My art and research begin with what AI discards.**
 
 In one of my installations, visitors could hear bell crickets in the room. People joining over Zoom could see the installation, but the call filtered out the crickets’ song.
 
-That question follows me into software. I work on ways to tell what a system has discarded, at which step, and whose experience gets lost along the way.
+That experience led me to a question that now runs through both my artwork and my contributions to open source software.
+
+**What gets discarded, at which step, and whose experience gets lost along the way?**
 
 ## Open source
 
