@@ -28,4 +28,19 @@ Three changes I contributed that have been merged upstream:
 
 In a separate line of research, I study how gaps in electricity demand data affect [rooftop solar sizing decisions](https://github.com/nozomugit/pv-calendar-sampling).
 
+## Selected recognition and academic service
+
+- **[Prix Ars Electronica 2026](https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/)** — Honorary Mention in Digital Humanity for *AI’s Silent Omissions*.
+- **NeurIPS 2026** — Presented a poster in the Creative AI Track and spoke on the panel “Who Gets to Shape Culture?”
+- **AIES 2026** — Program Committee member.
+
+## Research affiliations and education
+
+- Researcher, Institute of Science Tokyo
+- Former Visiting Researcher, RIKEN
+- MFA in Intermedia Art, Tokyo University of the Arts
+- BA, Faculty of Policy Management, Keio University
+
+## Get in touch
+
 If you’ve found a case where a model silently drops part of its input, I’d love to see a minimal example. You can reach me through [my website](https://nozomukubota.com/).
