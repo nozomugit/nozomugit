@@ -16,10 +16,9 @@ My work begins where something is classified as noise, an error, or an outlier.
 
 ### [I Am Improving — 改善しています](https://github.com/nozomugit/i-am-improving)
 
-An ongoing artwork (2026–). Every day, AI adds two lines to a text file:
+An ongoing artwork (2026–). Every day, AI appends a single line to a text file:
 
-> 改善しています  
-> I am improving
+> 改善しています
 
 A pull request, an approval, a merge. The same declaration of improvement, repeated indefinitely.
 
