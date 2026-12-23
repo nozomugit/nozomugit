@@ -1,32 +1,53 @@
-# 窪田 望｜Nozomu Kubota
-
-[English](https://github.com/nozomugit/nozomugit/blob/main/README.md)
-
-東京を拠点に活動する現代美術家・AI研究者です。［[作品・略歴](https://nozomukubota.com/)］
+# 窪田 望 · Nozomu Kubota
 
 **私は、AIが捨てたものから、制作と研究を始める。**
 
+東京を拠点に活動する現代美術家・AI研究者です。
+
+[作品・略歴](https://nozomukubota.com/) · [English](README.md)
+
 インスタレーション《バイナリ化する幽玄》では、会場にいる人には鈴虫の声が聞こえます。Zoom越しに参加した人には、作品は見えても、鈴虫の声はノイズとして消されてしまいます。
 
-この経験から生まれた問いが、今も私の作品制作とオープンソースへの貢献を貫いています。
+ノイズ、エラー、外れ値として分類されたものから、私の実践は始まります。
 
 **何が、どの段階で捨てられ、その過程で誰の経験が見えなくなるのか。**
 
+## GitHubを美術表現のメディウムとして
+
+### [《改善しています》 — I Am Improving](https://github.com/nozomugit/i-am-improving)
+
+2026年から継続する作品。AIは毎日、テキストファイルに次の2行を追加します。
+
+> 改善しています  
+> I am improving
+
+プルリクエスト、承認、マージ。同じ改善の宣言が、繰り返されます。
+
+[作品を見る](https://github.com/nozomugit/i-am-improving) · [プルリクエストの履歴](https://github.com/nozomugit/i-am-improving/pulls?q=is%3Apr+is%3Aclosed)
+
+## 研究・再現可能な実験
+
+| プロジェクト | 研究テーマ |
+| --- | --- |
+| [Production of Absence](https://github.com/nozomugit/production-of-absence-nsfw) · [論文 DOI](https://doi.org/10.1145/3840416.3840454) | Stable Diffusionの安全フィルタが何を排除するのかをコードと画像分析から検証する。 |
+| [Laya-JA](https://github.com/nozomugit/laya-ja) | 日本語モデルの適応と評価。追加学習による改善だけでなく、残された課題も検証する。 |
+| [PV calendar sampling](https://github.com/nozomugit/pv-calendar-sampling) | 電力需要データの欠落が住宅用太陽光発電設備の容量選択にどう影響するかを研究する。 |
+
+その他の実践として、手指の形や数が異なる人々の経験から画像生成AIの身体表象を問い直すドキュメンタリー[《AIが消し去る声》](https://nozomukubota.com/en/works/ais-silent-omissions/)や、山形県西川町の住民と共に音声認識AIを用いて地域の言葉を保存する《消えつつある方言のAI的保存》があります。
+
 ## オープンソースへの貢献
 
-私が提案し、各プロジェクトにマージされた変更を3件紹介します。
+各プロジェクトにマージされた変更：
 
-- **[Meta Muse Gadget SDK · #801](https://github.com/meta/muse-gadget-sdk/pull/801)** — サーバーが音声入力を抑制したときに、Linuxクライアントから音声を監視する側へ、その事実を通知するようにしました。
-- **[Meta Muse Gadget SDK · #844](https://github.com/meta/muse-gadget-sdk/pull/844)** — マイクの閾値設定によって、どれだけの音声入力がミュートされたかを報告する機能を追加しました。この2つの変更で、音声が途切れた原因を調べやすくなります。
-- **[Apple MLX · #5179](https://github.com/ml-explore/mlx/pull/5179)** — Huber損失の計算順序を変更し、float16で途中の値がオーバーフローする問題を修正しました。たとえば、二次関数で計算する範囲で誤差が300の場合、先に二乗すると90,000となり、表現できる上限を超えます。先に半分にしてから元の値を掛ければ、計算途中の値も範囲内に収まります。
+| プロジェクト | 貢献内容 |
+| --- | --- |
+| [Meta Muse Gadget SDK #801](https://github.com/meta/muse-gadget-sdk/pull/801) | サーバーが音声入力を抑制したことを音声監視側へ通知する。 |
+| [Meta Muse Gadget SDK #844](https://github.com/meta/muse-gadget-sdk/pull/844) | マイクの閾値によってミュートされた音声入力の量を報告する。 |
+| [Apple MLX #5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
-## 研究と作品
+前者2件では、音声が気づかれないまま抑制される現象を観測しやすくしました。後者では、二次関数の計算範囲で誤差が300の場合に、先に二乗すると90,000になってしまう問題を、計算順序の変更によって回避しました。
 
-- **[Production of Absence](https://github.com/nozomugit/production-of-absence-nsfw)** — Stable Diffusionの安全フィルタが、どの画像を鑑賞者に届けるかをどのように決めているのか。研究に使ったコードとデータを公開しています。
-- **[《AIが消し去る声》](https://nozomukubota.com/en/works/ais-silent-omissions/)** — 画像生成AIに5本指の手を描くよう教えるとき、私たちはどんな身体を当たり前だと考えているのか。手指の形や数が異なる人々の経験から、この問いを考えるドキュメンタリーです。
-- **《消えつつある方言のAI的保存》** — 山形県西川町の住民の方々と一緒に地域の言葉を録音し、音声認識AIが山形弁をより正確に聞き取れるようにする取り組みです。
-
-また、エネルギー分野では、電力需要データの欠落が[住宅の屋根に設置する太陽光発電設備の容量選択](https://github.com/nozomugit/pv-calendar-sampling)にどう影響するかを研究しています。
+[公開プルリクエスト一覧](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
 ## 主な受賞・学術活動
 
@@ -34,13 +55,10 @@
 - **NeurIPS 2026** — Creative AI Trackでポスター発表、パネル「Who Gets to Shape Culture?」に登壇
 - **AIES 2026** — プログラム委員
 
-## 研究所属・学歴
-
-- 東京科学大学 研究員
-- 理化学研究所 元客員研究員
-- 東京藝術大学大学院 美術研究科 先端芸術表現専攻 修士（美術）
-- 慶應義塾大学 総合政策学部卒業
+東京科学大学 研究員 · 理化学研究所 元客員研究員 · 東京藝術大学大学院 美術研究科 先端芸術表現専攻 修士（美術） · 慶應義塾大学 総合政策学部卒業
 
 ## お問い合わせ
 
-モデルが何の警告も出さずに入力の一部を捨ててしまう事例に出会った方は、ぜひ、現象を再現できる小さな例を[ウェブサイト](https://nozomukubota.com/)からお寄せください。
+モデルが何の警告も出さずに入力の一部を捨ててしまう事例に出会った方は、ぜひ、現象を再現できる小さな例をお寄せください。
+
+関連するリポジトリのIssueも歓迎します。研究・制作に関するお問い合わせは[ウェブサイト](https://nozomukubota.com/)から。
