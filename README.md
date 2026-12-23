@@ -36,15 +36,16 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-Changes merged upstream:
+**8 pull requests merged upstream across Meta Muse Gadget SDK (7) and Apple MLX (1).**
 
 | Project | Contribution |
 | --- | --- |
-| [Meta Muse Gadget SDK #801](https://github.com/meta/muse-gadget-sdk/pull/801) | Notify voice observers when the server suppresses input. |
-| [Meta Muse Gadget SDK #844](https://github.com/meta/muse-gadget-sdk/pull/844) | Report how much voice input the microphone threshold muted. |
-| [Apple MLX #5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
+| Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801), [#844](https://github.com/meta/muse-gadget-sdk/pull/844) | Make voice suppression observable through server-side input suppression notifications and local microphone muting statistics. |
+| Meta Muse Gadget SDK · [#871](https://github.com/meta/muse-gadget-sdk/pull/871), [#872](https://github.com/meta/muse-gadget-sdk/pull/872), [#874](https://github.com/meta/muse-gadget-sdk/pull/874) | Improve Linux Bluetooth configuration: scope MTU updates to GATT, allow users to opt out of BlueZ configuration, and preserve the original configuration backup. |
+| Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877), [#878](https://github.com/meta/muse-gadget-sdk/pull/878) | Harden the Linux installer by rejecting unsafe flag combinations and invalid proxy hosts or ports. |
+| Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
 
-The first two changes help make silent suppression observable. The third prevents an intermediate overflow: for an error of 300 in the quadratic region, squaring first produces 90,000, whereas halving first keeps the computation in range.
+These contributions span audio observability, configuration integrity, input validation, and numerical stability.
 
 [Explore my public pull requests](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
