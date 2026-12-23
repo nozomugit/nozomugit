@@ -36,15 +36,16 @@
 
 ## オープンソースへの貢献
 
-各プロジェクトにマージされた変更：
+**Meta Muse Gadget SDK（7件）とApple MLX（1件）で、計8件のプルリクエストが本家リポジトリにマージされています。**
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
-| [Meta Muse Gadget SDK #801](https://github.com/meta/muse-gadget-sdk/pull/801) | サーバーが音声入力を抑制したことを音声監視側へ通知する。 |
-| [Meta Muse Gadget SDK #844](https://github.com/meta/muse-gadget-sdk/pull/844) | マイクの閾値によってミュートされた音声入力の量を報告する。 |
-| [Apple MLX #5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
+| Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801)、[#844](https://github.com/meta/muse-gadget-sdk/pull/844) | サーバーによる音声入力の抑制を通知し、マイクの閾値でミュートされた音声入力の量を可視化する。 |
+| Meta Muse Gadget SDK · [#871](https://github.com/meta/muse-gadget-sdk/pull/871)、[#872](https://github.com/meta/muse-gadget-sdk/pull/872)、[#874](https://github.com/meta/muse-gadget-sdk/pull/874) | LinuxのBluetooth設定を改善。MTUの変更範囲をGATTに限定し、BlueZ設定を変更しない選択肢を設け、元の設定ファイルのバックアップを保持する。 |
+| Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877)、[#878](https://github.com/meta/muse-gadget-sdk/pull/878) | 不適切なオプションの組み合わせ、不正なプロキシホストやポート番号を検出し、Linuxインストーラーを堅牢化する。 |
+| Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
-前者2件では、音声が気づかれないまま抑制される現象を観測しやすくしました。後者では、二次関数の計算範囲で誤差が300の場合に、先に二乗すると90,000になってしまう問題を、計算順序の変更によって回避しました。
+音声処理の観測可能性、設定の保全、入力検証、数値計算の安定性に貢献しています。
 
 [公開プルリクエスト一覧](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
