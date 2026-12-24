@@ -36,7 +36,7 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（10件）とApple MLX（1件）で、計11件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（13件）とApple MLX（1件）で、計14件のプルリクエストが本家リポジトリにマージされています。**
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -45,10 +45,11 @@
 | Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877)、[#878](https://github.com/meta/muse-gadget-sdk/pull/878) | 不適切なオプションの組み合わせ、不正なプロキシホストやポート番号を検出し、Linuxインストーラーを堅牢化する。 |
 | Meta Muse Gadget SDK · [#924](https://github.com/meta/muse-gadget-sdk/pull/924) | 不正なプロキシURLを検出した際、認証情報をログに残さず、アプリのクラッシュを防ぐ。 |
 | Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | DNSの名前解決に失敗した場合、接続先から通知されたメディア用アドレスで接続を試みる。 |
-| Meta Muse Gadget SDK · [#927](https://github.com/meta/muse-gadget-sdk/pull/927) | RTPのヘッダー拡張とパディングの長さを検証し、ペイロードを取り出す前に不正なパケットを除外する。 |
+| Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
+| Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934)、[#935](https://github.com/meta/muse-gadget-sdk/pull/935) | 折り返し境界でUnicode異体字セレクタを保持し、端末の表示セル幅に基づいてタブを整列する。 |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
-音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、数値計算の安定性に貢献しています。
+音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。
 
 [公開プルリクエスト一覧](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
