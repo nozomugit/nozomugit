@@ -36,7 +36,7 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（13件）とApple MLX（1件）で、計14件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（14件）とApple MLX（1件）で、計15件のプルリクエストが本家リポジトリにマージされています。**
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -47,6 +47,7 @@
 | Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | DNSの名前解決に失敗した場合、接続先から通知されたメディア用アドレスで接続を試みる。 |
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
 | Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934)、[#935](https://github.com/meta/muse-gadget-sdk/pull/935) | 折り返し境界でUnicode異体字セレクタを保持し、端末の表示セル幅に基づいてタブを整列する。 |
+| Meta Muse Gadget SDK · [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | WAVファイルが途中で途切れている場合にエラーを通知し、長さが未確定の音声ストリームは末尾まで読み込めるようにする。 |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
 音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。
