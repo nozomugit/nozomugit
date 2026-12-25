@@ -38,6 +38,8 @@
 
 **Meta Muse Gadget SDK（16件）とApple MLX（1件）で、計17件のプルリクエストが本家リポジトリにマージされています。**
 
+[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月26日時点で**累計コミット数第10位（16コミット）**です（GitHub Insights、全期間、マージコミットを除く）。
+
 | プロジェクト | 貢献内容 |
 | --- | --- |
 | Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801)、[#844](https://github.com/meta/muse-gadget-sdk/pull/844) | サーバーによる音声入力の抑制を通知し、マイクの閾値でミュートされた音声入力の量を可視化する。 |
