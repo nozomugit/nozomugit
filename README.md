@@ -36,13 +36,14 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**15 pull requests merged upstream across Meta Muse Gadget SDK (14) and Apple MLX (1).**
+**16 pull requests merged upstream across Meta Muse Gadget SDK (15) and Apple MLX (1).**
 
 | Project | Contribution |
 | --- | --- |
 | Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801), [#844](https://github.com/meta/muse-gadget-sdk/pull/844) | Make voice suppression observable through server-side input suppression notifications and local microphone muting statistics. |
 | Meta Muse Gadget SDK · [#871](https://github.com/meta/muse-gadget-sdk/pull/871), [#872](https://github.com/meta/muse-gadget-sdk/pull/872), [#874](https://github.com/meta/muse-gadget-sdk/pull/874) | Improve Linux Bluetooth configuration: scope MTU updates to GATT, allow users to opt out of BlueZ configuration, and preserve the original configuration backup. |
 | Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877), [#878](https://github.com/meta/muse-gadget-sdk/pull/878) | Harden the Linux installer by rejecting unsafe flag combinations and invalid proxy hosts or ports. |
+| Meta Muse Gadget SDK · [#902](https://github.com/meta/muse-gadget-sdk/pull/902) | Fix a bug where discarded microphone frames could cause the client to transmit below-threshold audio for up to 400 ms after a call resumed. |
 | Meta Muse Gadget SDK · [#924](https://github.com/meta/muse-gadget-sdk/pull/924) | Handle malformed proxy URLs without crashing or exposing credentials in diagnostics. |
 | Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | Fall back to advertised media addresses when DNS resolution fails. |
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926), [#927](https://github.com/meta/muse-gadget-sdk/pull/927) | Validate H.264 STAP-A aggregates and RTP extension/padding lengths, rejecting malformed media input and supporting recovery. |
