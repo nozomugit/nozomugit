@@ -36,7 +36,7 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**14 pull requests merged upstream across Meta Muse Gadget SDK (13) and Apple MLX (1).**
+**15 pull requests merged upstream across Meta Muse Gadget SDK (14) and Apple MLX (1).**
 
 | Project | Contribution |
 | --- | --- |
@@ -47,6 +47,7 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 | Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | Fall back to advertised media addresses when DNS resolution fails. |
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926), [#927](https://github.com/meta/muse-gadget-sdk/pull/927) | Validate H.264 STAP-A aggregates and RTP extension/padding lengths, rejecting malformed media input and supporting recovery. |
 | Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934), [#935](https://github.com/meta/muse-gadget-sdk/pull/935) | Preserve Unicode variation selectors at wrap boundaries and align tabs by terminal cell width. |
+| Meta Muse Gadget SDK · [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | Report truncated WAV input while preserving support for streamed audio with an unknown length. |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
 
 These contributions span audio observability, configuration integrity, input validation, network reliability, Unicode text rendering, and numerical stability.
