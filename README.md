@@ -38,6 +38,8 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 **17 pull requests merged upstream across Meta Muse Gadget SDK (16) and Apple MLX (1).**
 
+[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#10 by all-time commits (16 commits)**, as of December 26, 2026 (GitHub Insights; merge commits excluded).
+
 | Project | Contribution |
 | --- | --- |
 | Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801), [#844](https://github.com/meta/muse-gadget-sdk/pull/844) | Make voice suppression observable through server-side input suppression notifications and local microphone muting statistics. |
