@@ -36,7 +36,7 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（15件）とApple MLX（1件）で、計16件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（16件）とApple MLX（1件）で、計17件のプルリクエストが本家リポジトリにマージされています。**
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -44,6 +44,7 @@
 | Meta Muse Gadget SDK · [#871](https://github.com/meta/muse-gadget-sdk/pull/871)、[#872](https://github.com/meta/muse-gadget-sdk/pull/872)、[#874](https://github.com/meta/muse-gadget-sdk/pull/874) | LinuxのBluetooth設定を改善。MTUの変更範囲をGATTに限定し、BlueZ設定を変更しない選択肢を設け、元の設定ファイルのバックアップを保持する。 |
 | Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877)、[#878](https://github.com/meta/muse-gadget-sdk/pull/878) | 不適切なオプションの組み合わせ、不正なプロキシホストやポート番号を検出し、Linuxインストーラーを堅牢化する。 |
 | Meta Muse Gadget SDK · [#902](https://github.com/meta/muse-gadget-sdk/pull/902) | 通話の保留時に破棄された音声が発話として扱われ、再開後に閾値未満の音が最大400ミリ秒間送信される不具合を修正。 |
+| Meta Muse Gadget SDK · [#903](https://github.com/meta/muse-gadget-sdk/pull/903) | 音声通話の開始前にマイクの閾値を検証し、不正な引数をペアリングや接続処理の前に通知する。 |
 | Meta Muse Gadget SDK · [#924](https://github.com/meta/muse-gadget-sdk/pull/924) | 不正なプロキシURLを検出した際、認証情報をログに残さず、アプリのクラッシュを防ぐ。 |
 | Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | DNSの名前解決に失敗した場合、接続先から通知されたメディア用アドレスで接続を試みる。 |
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
