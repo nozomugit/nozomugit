@@ -36,9 +36,9 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（16件）とApple MLX（1件）で、計17件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（18件）とApple MLX（1件）で、計19件のプルリクエストが本家リポジトリにマージされています。**
 
-[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月26日時点で**累計コミット数第10位（16コミット）**です（GitHub Insights、全期間、マージコミットを除く）。
+[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月27日時点で**累計コミット数第7位（18コミット）**です（GitHub Insights、全期間、マージコミットを除く）。
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -52,6 +52,8 @@
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
 | Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934)、[#935](https://github.com/meta/muse-gadget-sdk/pull/935) | 折り返し境界でUnicode異体字セレクタを保持し、端末の表示セル幅に基づいてタブを整列する。 |
 | Meta Muse Gadget SDK · [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | WAVファイルが途中で途切れている場合にエラーを通知し、長さが未確定の音声ストリームは末尾まで読み込めるようにする。 |
+| Meta Muse Gadget SDK · [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | DNS名前解決と通知済みのメディアアドレスへの接続を同じ期限内で並行して行い、ICE接続の信頼性を向上させる。 |
+| Meta Muse Gadget SDK · [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | RTPタイムスタンプが切り替わった際に未完成のH.264データを破棄し、キーフレームを要求して復旧を促す。 |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
 音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。
