@@ -36,9 +36,9 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**17 pull requests merged upstream across Meta Muse Gadget SDK (16) and Apple MLX (1).**
+**19 pull requests merged upstream across Meta Muse Gadget SDK (18) and Apple MLX (1).**
 
-[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#10 by all-time commits (16 commits)**, as of December 26, 2026 (GitHub Insights; merge commits excluded).
+[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#7 by all-time commits (18 commits)**, as of December 27, 2026 (GitHub Insights; merge commits excluded).
 
 | Project | Contribution |
 | --- | --- |
@@ -52,6 +52,8 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 | Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926), [#927](https://github.com/meta/muse-gadget-sdk/pull/927) | Validate H.264 STAP-A aggregates and RTP extension/padding lengths, rejecting malformed media input and supporting recovery. |
 | Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934), [#935](https://github.com/meta/muse-gadget-sdk/pull/935) | Preserve Unicode variation selectors at wrap boundaries and align tabs by terminal cell width. |
 | Meta Muse Gadget SDK · [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | Report truncated WAV input while preserving support for streamed audio with an unknown length. |
+| Meta Muse Gadget SDK · [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | Race DNS resolution with advertised media addresses under the same connection deadline, improving ICE connection reliability. |
+| Meta Muse Gadget SDK · [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | Discard unfinished H.264 units when RTP timestamps change and request a keyframe to recover. |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
 
 These contributions span audio observability, configuration integrity, input validation, network reliability, Unicode text rendering, and numerical stability.
