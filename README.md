@@ -65,10 +65,10 @@ These contributions span audio observability, configuration integrity, input val
 ## Selected recognition and academic service
 
 - **[Prix Ars Electronica 2026](https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/)** — Honorary Mention, Digital Humanity, for *AI’s Silent Omissions*.
-- **NeurIPS 2026** — Creative AI Track poster presenter and panelist, “Who Gets to Shape Culture?”
-- **AIES 2026** — Program Committee member.
+- **NeurIPS 2026** — Creative AI Track [poster presenter](https://neurips.cc/virtual/2026/loc/sydney/poster/160694) and panelist, [“Who Gets to Shape Culture?”](https://neurips.cc/virtual/2026/loc/sydney/special/181141)
+- **AIES 2026** — [Program Committee member](https://www.aies-conference.com/2026/pcs/).
 
-Researcher, Institute of Science Tokyo · Former Visiting Researcher, RIKEN · MFA, Tokyo University of the Arts · BA, Keio University.
+Researcher, Institute of Science Tokyo · Former Visiting Researcher, [RIKEN](https://www.bdr.riken.jp/en/research/labs/kataoka-y/index.html) · MFA, Tokyo University of the Arts · BA, Keio University.
 
 ## Get in touch
 
