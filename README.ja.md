@@ -38,7 +38,7 @@
 
 **Meta Muse Gadget SDK（20件）とApple MLX（1件）で、計21件のプルリクエストが本家リポジトリにマージされています。**
 
-[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月28日時点で**累計コミット数第7位（20コミット）**です（GitHub Insights、全期間、マージコミットを除く）。
+[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月28日時点で<strong>累計コミット数第7位（20コミット）</strong>です（GitHub Insights、全期間、マージコミットを除く）。
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
