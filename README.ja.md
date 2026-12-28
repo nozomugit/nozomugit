@@ -65,10 +65,10 @@
 ## 主な受賞・学術活動
 
 - **[Prix Ars Electronica 2026](https://ars.electronica.art/negotiatinghumanity/en/view/ais-silent-omissions-39938ddb450c805fa16bc26f87c6891d/)** — 《AIが消し去る声》でDigital Humanity部門のHonorary Mentionを受賞
-- **NeurIPS 2026** — Creative AI Trackでポスター発表、パネル「Who Gets to Shape Culture?」に登壇
-- **AIES 2026** — プログラム委員
+- **NeurIPS 2026** — Creative AI Trackで[ポスター発表](https://neurips.cc/virtual/2026/loc/sydney/poster/160694)、パネル[「Who Gets to Shape Culture?」](https://neurips.cc/virtual/2026/loc/sydney/special/181141)に登壇
+- **AIES 2026** — [プログラム委員](https://www.aies-conference.com/2026/pcs/)
 
-東京科学大学 研究員 · 理化学研究所 元客員研究員 · 東京藝術大学大学院 美術研究科 先端芸術表現専攻 修士（美術） · 慶應義塾大学 総合政策学部卒業
+東京科学大学 研究員 · [理化学研究所](https://www.bdr.riken.jp/ja/research/labs/kataoka-y/index.html) 元客員研究員 · 東京藝術大学大学院 美術研究科 先端芸術表現専攻 修士（美術） · 慶應義塾大学 総合政策学部卒業
 
 ## お問い合わせ
 
