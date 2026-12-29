@@ -36,9 +36,9 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**23 pull requests merged upstream across Meta Muse Gadget SDK (22) and Apple MLX (1).**
+**25 pull requests merged upstream across Meta Muse Gadget SDK (24) and Apple MLX (1).**
 
-[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#5 by all-time commits (22 commits)**, as of December 29, 2026 (GitHub Insights; merge commits excluded).
+[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#5 by all-time commits (24 commits)**, as of December 29, 2026 (GitHub Insights; merge commits excluded).
 
 | Project | Contribution |
 | --- | --- |
@@ -58,9 +58,11 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 | Meta Muse Gadget SDK · [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | Enforce UTF-8 decoding for NDJSON streams, rejecting malformed encodings while preserving valid fragmented Japanese text and UTF-8 BOM support. |
 | Meta Muse Gadget SDK · [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Keep Unicode nonspacing and enclosing marks with their base glyphs to prevent broken text wrapping and tab alignment. |
 | Meta Muse Gadget SDK · [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | Prevent a capture-queue race from dropping an extra microphone frame, avoiding an unnecessary 40 ms audio gap. |
+| Meta Muse Gadget SDK · [#995](https://github.com/meta/muse-gadget-sdk/pull/995) | Report PortAudio input-overflow and output-underflow callbacks, making audio-device failures observable without changing buffering. |
+| Meta Muse Gadget SDK · [#1002](https://github.com/meta/muse-gadget-sdk/pull/1002) | Measure microphone input discarded by call gating separately from threshold muting, including actual discarded PCM duration. |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
 
-These contributions span audio observability, configuration integrity, input validation, network reliability, Unicode text rendering, and numerical stability.
+These contributions span audio observability, configuration integrity, input validation, network reliability, Unicode text rendering, and numerical stability. In particular, the audio work makes previously silent losses observable at distinct stages: microphone capture, client-side gating, threshold muting, and server-side suppression.
 
 [Explore my public pull requests](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
