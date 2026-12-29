@@ -36,9 +36,9 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**21 pull requests merged upstream across Meta Muse Gadget SDK (20) and Apple MLX (1).**
+**23 pull requests merged upstream across Meta Muse Gadget SDK (22) and Apple MLX (1).**
 
-[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#7 by all-time commits (20 commits)**, as of December 28, 2026 (GitHub Insights; merge commits excluded).
+[Meta Muse Gadget SDK contributor ranking](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1): **#5 by all-time commits (22 commits)**, as of December 29, 2026 (GitHub Insights; merge commits excluded).
 
 | Project | Contribution |
 | --- | --- |
@@ -56,6 +56,8 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 | Meta Muse Gadget SDK · [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | Race DNS resolution with advertised media addresses under the same connection deadline, improving ICE connection reliability. |
 | Meta Muse Gadget SDK · [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | Discard unfinished H.264 units when RTP timestamps change and request a keyframe to recover. |
 | Meta Muse Gadget SDK · [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | Enforce UTF-8 decoding for NDJSON streams, rejecting malformed encodings while preserving valid fragmented Japanese text and UTF-8 BOM support. |
+| Meta Muse Gadget SDK · [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Keep Unicode nonspacing and enclosing marks with their base glyphs to prevent broken text wrapping and tab alignment. |
+| Meta Muse Gadget SDK · [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | Prevent a capture-queue race from dropping an extra microphone frame, avoiding an unnecessary 40 ms audio gap. |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Reorder Huber loss arithmetic to prevent intermediate float16 overflow. |
 
 These contributions span audio observability, configuration integrity, input validation, network reliability, Unicode text rendering, and numerical stability.
