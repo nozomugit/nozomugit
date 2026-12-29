@@ -36,9 +36,9 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（20件）とApple MLX（1件）で、計21件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（22件）とApple MLX（1件）で、計23件のプルリクエストが本家リポジトリにマージされています。**
 
-[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月28日時点で<strong>累計コミット数第7位（20コミット）</strong>です（GitHub Insights、全期間、マージコミットを除く）。
+[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月29日時点で、累計コミット数は **第5位（22コミット）** です（GitHub Insights、全期間、マージコミットを除く）。
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -56,6 +56,8 @@
 | Meta Muse Gadget SDK · [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | DNS名前解決と通知済みのメディアアドレスへの接続を同じ期限内で並行して行い、ICE接続の信頼性を向上させる。 |
 | Meta Muse Gadget SDK · [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | RTPタイムスタンプが切り替わった際に未完成のH.264データを破棄し、キーフレームを要求して復旧を促す。 |
 | Meta Muse Gadget SDK · [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | NDJSONストリームのUTF-8デコードを厳格化し、不正な文字エンコーディングを拒否する。分割受信した日本語テキストやUTF-8 BOMへの対応は維持する。 |
+| Meta Muse Gadget SDK · [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Unicodeの非前進結合記号・囲み結合記号を基底文字と一緒に扱い、端末で文字の折り返しやタブの位置が崩れるのを防ぐ。 |
+| Meta Muse Gadget SDK · [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | マイク入力キューの競合により余分な音声フレームが破棄される不具合を修正し、不必要な40ミリ秒の音声欠落を防ぐ。 |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
 音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。
