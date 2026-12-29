@@ -36,9 +36,9 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（22件）とApple MLX（1件）で、計23件のプルリクエストが本家リポジトリにマージされています。**
+**Meta Muse Gadget SDK（24件）とApple MLX（1件）で、計25件のプルリクエストが本家リポジトリにマージされています。**
 
-[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月29日時点で、累計コミット数は **第5位（22コミット）** です（GitHub Insights、全期間、マージコミットを除く）。
+[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月29日時点で、累計コミット数は **第5位（24コミット）** です（GitHub Insights、全期間、マージコミットを除く）。
 
 | プロジェクト | 貢献内容 |
 | --- | --- |
@@ -58,9 +58,11 @@
 | Meta Muse Gadget SDK · [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | NDJSONストリームのUTF-8デコードを厳格化し、不正な文字エンコーディングを拒否する。分割受信した日本語テキストやUTF-8 BOMへの対応は維持する。 |
 | Meta Muse Gadget SDK · [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Unicodeの非前進結合記号・囲み結合記号を基底文字と一緒に扱い、端末で文字の折り返しやタブの位置が崩れるのを防ぐ。 |
 | Meta Muse Gadget SDK · [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | マイク入力キューの競合により余分な音声フレームが破棄される不具合を修正し、不必要な40ミリ秒の音声欠落を防ぐ。 |
+| Meta Muse Gadget SDK · [#995](https://github.com/meta/muse-gadget-sdk/pull/995) | PortAudioの入力オーバーフロー・出力アンダーフローが発生したコールバックを集計し、バッファ処理を変更せずに音声デバイスの不具合を可視化する。 |
+| Meta Muse Gadget SDK · [#1002](https://github.com/meta/muse-gadget-sdk/pull/1002) | 通話の保留や半二重モードなどで送信前に破棄されたマイク入力の実際の長さを、閾値によるミュートとは別に計測する。 |
 | Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
 
-音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。
+音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。特に音声処理では、マイク収録、通話制御、音量閾値、サーバー側の抑制といった異なる段階で、これまで見えなかった入力の欠落や抑制を観測可能にすることを目指しています。
 
 [公開プルリクエスト一覧](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
