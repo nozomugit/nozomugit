@@ -4,7 +4,7 @@
 
 東京を拠点に活動する現代美術家・AI研究者です。
 
-[作品・略歴](https://nozomukubota.com/) · [English](README.md)
+[作品・略歴](https://nozomukubota.com/) · [OSSへの貢献](#オープンソースへの貢献) · [English](README.md)
 
 インスタレーション《バイナリ化する幽玄》では、会場にいる人には鈴虫の声が聞こえます。Zoom越しに参加した人には、作品は見えても、鈴虫の声はノイズとして消されてしまいます。
 
@@ -36,33 +36,47 @@
 
 ## オープンソースへの貢献
 
-**Meta Muse Gadget SDK（24件）とApple MLX（1件）で、計25件のプルリクエストが本家リポジトリにマージされています。**
+**マージされたプルリクエストは計25件** · [Meta Muse Gadget SDK（24件）](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX（1件）](https://github.com/ml-explore/mlx/pull/5179)
 
-[Meta Muse Gadget SDKのコントリビューターランキング](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)では、2026年12月29日時点で、累計コミット数は **第5位（24コミット）** です（GitHub Insights、全期間、マージコミットを除く）。
+**Meta Muse Gadget SDKの累計コミット数で第5位** · [24コミット](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)（2026年12月29日時点のGitHub Insights。全期間、マージコミットを除く）
 
-| プロジェクト | 貢献内容 |
+### 音はどこで消えたのか
+
+鈴虫の作品では、会場とZoomで聞こえる音の違いを体験してもらいました。コードを書くときは、その違いが生まれる処理を一つずつたどります。
+
+MuseのLinux版では、通話の保留中にマイク入力が破棄されても、音量の閾値によるミュート時間は「0秒」と表示されることがあります。そこで、[送信前に破棄された音声の長さを別に計測できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1002)。また、[マイク入力の処理が重なると余分に40ミリ秒の音が欠ける不具合](https://github.com/meta/muse-gadget-sdk/pull/983)も修正しました。
+
+<details>
+<summary>マージされた25件の詳細を見る</summary>
+
+**Meta Muse Gadget SDK**
+
+| PR | 変更内容 |
 | --- | --- |
-| Meta Muse Gadget SDK · [#801](https://github.com/meta/muse-gadget-sdk/pull/801)、[#844](https://github.com/meta/muse-gadget-sdk/pull/844) | サーバーによる音声入力の抑制を通知し、マイクの閾値でミュートされた音声入力の量を可視化する。 |
-| Meta Muse Gadget SDK · [#871](https://github.com/meta/muse-gadget-sdk/pull/871)、[#872](https://github.com/meta/muse-gadget-sdk/pull/872)、[#874](https://github.com/meta/muse-gadget-sdk/pull/874) | LinuxのBluetooth設定を改善。MTUの変更範囲をGATTに限定し、BlueZ設定を変更しない選択肢を設け、元の設定ファイルのバックアップを保持する。 |
-| Meta Muse Gadget SDK · [#877](https://github.com/meta/muse-gadget-sdk/pull/877)、[#878](https://github.com/meta/muse-gadget-sdk/pull/878) | 不適切なオプションの組み合わせ、不正なプロキシホストやポート番号を検出し、Linuxインストーラーを堅牢化する。 |
-| Meta Muse Gadget SDK · [#902](https://github.com/meta/muse-gadget-sdk/pull/902) | 通話の保留時に破棄された音声が発話として扱われ、再開後に閾値未満の音が最大400ミリ秒間送信される不具合を修正。 |
-| Meta Muse Gadget SDK · [#903](https://github.com/meta/muse-gadget-sdk/pull/903) | 音声通話の開始前にマイクの閾値を検証し、不正な引数をペアリングや接続処理の前に通知する。 |
-| Meta Muse Gadget SDK · [#924](https://github.com/meta/muse-gadget-sdk/pull/924) | 不正なプロキシURLを検出した際、認証情報をログに残さず、アプリのクラッシュを防ぐ。 |
-| Meta Muse Gadget SDK · [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | DNSの名前解決に失敗した場合、接続先から通知されたメディア用アドレスで接続を試みる。 |
-| Meta Muse Gadget SDK · [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
-| Meta Muse Gadget SDK · [#934](https://github.com/meta/muse-gadget-sdk/pull/934)、[#935](https://github.com/meta/muse-gadget-sdk/pull/935) | 折り返し境界でUnicode異体字セレクタを保持し、端末の表示セル幅に基づいてタブを整列する。 |
-| Meta Muse Gadget SDK · [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | WAVファイルが途中で途切れている場合にエラーを通知し、長さが未確定の音声ストリームは末尾まで読み込めるようにする。 |
-| Meta Muse Gadget SDK · [#937](https://github.com/meta/muse-gadget-sdk/pull/937) | Bluetooth設定前に不正なペアリングタイムアウトを検出し、秒単位まで正確なセットアップ時間を表示する。 |
-| Meta Muse Gadget SDK · [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | DNS名前解決と通知済みのメディアアドレスへの接続を同じ期限内で並行して行い、ICE接続の信頼性を向上させる。 |
-| Meta Muse Gadget SDK · [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | RTPタイムスタンプが切り替わった際に未完成のH.264データを破棄し、キーフレームを要求して復旧を促す。 |
-| Meta Muse Gadget SDK · [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | NDJSONストリームのUTF-8デコードを厳格化し、不正な文字エンコーディングを拒否する。分割受信した日本語テキストやUTF-8 BOMへの対応は維持する。 |
-| Meta Muse Gadget SDK · [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Unicodeの非前進結合記号・囲み結合記号を基底文字と一緒に扱い、端末で文字の折り返しやタブの位置が崩れるのを防ぐ。 |
-| Meta Muse Gadget SDK · [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | マイク入力キューの競合により余分な音声フレームが破棄される不具合を修正し、不必要な40ミリ秒の音声欠落を防ぐ。 |
-| Meta Muse Gadget SDK · [#995](https://github.com/meta/muse-gadget-sdk/pull/995) | PortAudioの入力オーバーフロー・出力アンダーフローが発生したコールバックを集計し、バッファ処理を変更せずに音声デバイスの不具合を可視化する。 |
-| Meta Muse Gadget SDK · [#1002](https://github.com/meta/muse-gadget-sdk/pull/1002) | 通話の保留や半二重モードなどで送信前に破棄されたマイク入力の実際の長さを、閾値によるミュートとは別に計測する。 |
-| Apple MLX · [#5179](https://github.com/ml-explore/mlx/pull/5179) | Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。 |
+| [#801](https://github.com/meta/muse-gadget-sdk/pull/801)、[#844](https://github.com/meta/muse-gadget-sdk/pull/844) | サーバーによる音声入力の抑制を通知し、マイクの閾値でミュートされた音声入力の量を可視化する。 |
+| [#871](https://github.com/meta/muse-gadget-sdk/pull/871)、[#872](https://github.com/meta/muse-gadget-sdk/pull/872)、[#874](https://github.com/meta/muse-gadget-sdk/pull/874) | LinuxのBluetooth設定を改善。MTUの変更範囲をGATTに限定し、BlueZ設定を変更しない選択肢を設け、元の設定ファイルのバックアップを保持する。 |
+| [#877](https://github.com/meta/muse-gadget-sdk/pull/877)、[#878](https://github.com/meta/muse-gadget-sdk/pull/878) | 不適切なオプションの組み合わせ、不正なプロキシホストやポート番号を検出し、Linuxインストーラーを堅牢化する。 |
+| [#902](https://github.com/meta/muse-gadget-sdk/pull/902) | 通話の保留時に破棄された音声が発話として扱われ、再開後に閾値未満の音が最大400ミリ秒間送信される不具合を修正。 |
+| [#903](https://github.com/meta/muse-gadget-sdk/pull/903) | 音声通話の開始前にマイクの閾値を検証し、不正な引数をペアリングや接続処理の前に通知する。 |
+| [#924](https://github.com/meta/muse-gadget-sdk/pull/924) | 不正なプロキシURLを検出した際、認証情報をログに残さず、アプリのクラッシュを防ぐ。 |
+| [#925](https://github.com/meta/muse-gadget-sdk/pull/925) | DNSの名前解決に失敗した場合、接続先から通知されたメディア用アドレスで接続を試みる。 |
+| [#926](https://github.com/meta/muse-gadget-sdk/pull/926)、[#927](https://github.com/meta/muse-gadget-sdk/pull/927) | H.264 STAP-AとRTPのヘッダー拡張・パディング長を検証し、不正なメディア入力を除外して復旧を支援する。 |
+| [#934](https://github.com/meta/muse-gadget-sdk/pull/934)、[#935](https://github.com/meta/muse-gadget-sdk/pull/935) | 折り返し境界でUnicode異体字セレクタを保持し、端末の表示セル幅に基づいてタブを整列する。 |
+| [#936](https://github.com/meta/muse-gadget-sdk/pull/936) | WAVファイルが途中で途切れている場合にエラーを通知し、長さが未確定の音声ストリームは末尾まで読み込めるようにする。 |
+| [#937](https://github.com/meta/muse-gadget-sdk/pull/937) | Bluetooth設定前に不正なペアリングタイムアウトを検出し、秒単位まで正確なセットアップ時間を表示する。 |
+| [#942](https://github.com/meta/muse-gadget-sdk/pull/942) | DNS名前解決と通知済みのメディアアドレスへの接続を同じ期限内で並行して行い、ICE接続の信頼性を向上させる。 |
+| [#943](https://github.com/meta/muse-gadget-sdk/pull/943) | RTPタイムスタンプが切り替わった際に未完成のH.264データを破棄し、キーフレームを要求して復旧を促す。 |
+| [#945](https://github.com/meta/muse-gadget-sdk/pull/945) | NDJSONストリームのUTF-8デコードを厳格化し、不正な文字エンコーディングを拒否する。分割受信した日本語テキストやUTF-8 BOMへの対応は維持する。 |
+| [#946](https://github.com/meta/muse-gadget-sdk/pull/946) | Unicodeの非前進結合記号・囲み結合記号を基底文字と一緒に扱い、端末で文字の折り返しやタブの位置が崩れるのを防ぐ。 |
+| [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | マイク入力キューの競合により余分な音声フレームが破棄される不具合を修正し、不必要な40ミリ秒の音声欠落を防ぐ。 |
+| [#995](https://github.com/meta/muse-gadget-sdk/pull/995) | PortAudioの入力オーバーフロー・出力アンダーフローが発生したコールバックを集計し、バッファ処理を変更せずに音声デバイスの不具合を可視化する。 |
+| [#1002](https://github.com/meta/muse-gadget-sdk/pull/1002) | 通話の保留や半二重モードなどで送信前に破棄されたマイク入力の実際の長さを、閾値によるミュートとは別に計測する。 |
 
-音声処理の観測可能性、設定の保全、入力検証、通信の信頼性、Unicodeテキスト表示、数値計算の安定性に貢献しています。特に音声処理では、マイク収録、通話制御、音量閾値、サーバー側の抑制といった異なる段階で、これまで見えなかった入力の欠落や抑制を観測可能にすることを目指しています。
+**Apple MLX**
+
+[#5179](https://github.com/ml-explore/mlx/pull/5179) — Huber損失の計算順序を変更し、float16の中間値のオーバーフローを防ぐ。
+
+</details>
 
 [公開プルリクエスト一覧](https://github.com/pulls?q=is%3Apr+author%3Anozomugit)
 
