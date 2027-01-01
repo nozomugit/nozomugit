@@ -36,18 +36,24 @@
 
 ## オープンソースへの貢献
 
-**マージされたプルリクエストは計25件** · [Meta Muse Gadget SDK（24件）](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX（1件）](https://github.com/ml-explore/mlx/pull/5179)
+**本家OSSへのマージ済みプルリクエストは計30件** · [Meta Muse Gadget SDK（29件）](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX（1件）](https://github.com/ml-explore/mlx/pull/5179)
 
-**Meta Muse Gadget SDKの累計コミット数で第5位** · [24コミット](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)（2026年12月29日時点のGitHub Insights。全期間、マージコミットを除く）
+**Meta Muse Gadget SDKの累計コミット数で第5位** · [29コミット](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)（2027年1月1日・日本時間のGitHub Insights。全期間、マージコミットを除く）。PR件数には未マージのPRや自身のリポジトリを含めていません。
+
+OSSでは、気づかれないデータ欠落を可視化すること、多言語の入力を保つこと、ソフトウェアの信頼性を高めることを重視しています。AIを活用した開発でも、不具合の再現と回帰テストを行い、変更と検証の内容をリンク先のPRに記録しています。
 
 ### 音はどこで消えたのか
 
 鈴虫の作品では、会場とZoomで聞こえる音の違いを体験してもらいました。コードを書くときは、その違いが生まれる処理を一つずつたどります。
 
-MuseのLinux版では、通話の保留中にマイク入力が破棄されても、音量の閾値によるミュート時間は「0秒」と表示されることがあります。そこで、[送信前に破棄された音声の長さを別に計測できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1002)。また、[マイク入力の処理が重なると余分に40ミリ秒の音が欠ける不具合](https://github.com/meta/muse-gadget-sdk/pull/983)も修正しました。
+MuseのLinux版では、通話の保留中にマイク入力が破棄されても、音量の閾値によるミュート時間は「0秒」と表示されることがあります。そこで、[送信前に破棄された音声の長さを別に計測できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1002)。また、[マイク入力の処理が重なると余分に40ミリ秒の音が欠ける不具合](https://github.com/meta/muse-gadget-sdk/pull/983)を修正し、[マイク入力キューで発生した音声欠落も検知できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1048)。これにより、ソフトウェア内部の欠落と、デバイス側のオーバーフローやサーバー側の抑制を切り分ける手がかりが得られます。
+
+### 文字はどこで消えたのか
+
+端末の入力処理では、日本語の全角空白や改行禁止スペースが通知なしに消えることがありました。[Unicodeの空白文字を保持する修正](https://github.com/meta/muse-gadget-sdk/pull/1041)に加え、[結合文字を壊さない編集操作](https://github.com/meta/muse-gadget-sdk/pull/1004)や[全角文字と空白が混在する場合のカーソル移動](https://github.com/meta/muse-gadget-sdk/pull/1008)も改善しました。モデルに届く前の処理で、多言語のテキストが意図せず欠落・変形する問題への具体的な取り組みです。
 
 <details>
-<summary>マージされた25件の詳細を見る</summary>
+<summary>マージされた30件の詳細を見る</summary>
 
 **Meta Muse Gadget SDK**
 
@@ -71,6 +77,11 @@ MuseのLinux版では、通話の保留中にマイク入力が破棄されて�
 | [#983](https://github.com/meta/muse-gadget-sdk/pull/983) | マイク入力キューの競合により余分な音声フレームが破棄される不具合を修正し、不必要な40ミリ秒の音声欠落を防ぐ。 |
 | [#995](https://github.com/meta/muse-gadget-sdk/pull/995) | PortAudioの入力オーバーフロー・出力アンダーフローが発生したコールバックを集計し、バッファ処理を変更せずに音声デバイスの不具合を可視化する。 |
 | [#1002](https://github.com/meta/muse-gadget-sdk/pull/1002) | 通話の保留や半二重モードなどで送信前に破棄されたマイク入力の実際の長さを、閾値によるミュートとは別に計測する。 |
+| [#1004](https://github.com/meta/muse-gadget-sdk/pull/1004) | 入力を正規化せず、分解された結合記号を基底文字と一緒に扱う端末編集操作を実装する。 |
+| [#1008](https://github.com/meta/muse-gadget-sdk/pull/1008) | 折り返し付近の空白をまたぐ端末チャットの編集中に、カーソル位置を区別できるようにする。 |
+| [#1012](https://github.com/meta/muse-gadget-sdk/pull/1012) | マイク入力のバッファが残っていても全二重ビデオ通話を停止できるようにする。半二重処理は維持する。 |
+| [#1041](https://github.com/meta/muse-gadget-sdk/pull/1041) | 日本語の全角空白や改行禁止スペースを含むUnicode空白文字を、端末入力時に保持する。 |
+| [#1048](https://github.com/meta/muse-gadget-sdk/pull/1048) | 連続した読み取りの間に破棄されたマイク入力バッファを報告し、キュー由来の欠落と他の音声抑制を区別できるようにする。 |
 
 **Apple MLX**
 
