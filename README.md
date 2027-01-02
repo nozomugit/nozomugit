@@ -36,9 +36,9 @@ Other work includes [AI’s Silent Omissions](https://nozomukubota.com/en/works/
 
 ## Selected open-source contributions
 
-**30 pull requests merged into upstream open-source projects** · [Meta Muse Gadget SDK (29)](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX (1)](https://github.com/ml-explore/mlx/pull/5179)
+**36 pull requests merged across two upstream open-source projects** · [Meta Muse Gadget SDK (35)](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX (1)](https://github.com/ml-explore/mlx/pull/5179)
 
-**#5 in Meta Muse Gadget SDK by all-time commits** · [29 commits](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1) as of January 1, 2027 (JST). Based on GitHub Insights, excluding merge commits. Only merged upstream contributions are counted above; open PRs and self-owned repositories are excluded from the PR total.
+**#5 in Meta Muse Gadget SDK by all-time commits** · [35 commits](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1) as of January 2, 2027 (JST). Based on GitHub Insights, excluding merge commits. Only merged upstream contributions are counted above; open PRs and self-owned repositories are excluded from the PR total.
 
 My open-source work focuses on making silent data loss observable, preserving multilingual input, and improving software reliability. My AI-assisted contributions include reproducible bug reports and regression testing; the linked PRs document the changes and validation.
 
@@ -46,14 +46,14 @@ My open-source work focuses on making silent data loss observable, preserving mu
 
 When the crickets went silent over Zoom, I could hear the difference between the room and the call. In software, I want to pinpoint the step where the sound disappears.
 
-In the Muse Linux client, the microphone statistics could show zero seconds muted even when the client had discarded microphone input during a hold. I added a [separate counter for that discarded audio](https://github.com/meta/muse-gadget-sdk/pull/1002). I also [fixed a race in the capture queue](https://github.com/meta/muse-gadget-sdk/pull/983) that could drop an extra 40 ms of sound, and [made otherwise silent capture-queue loss observable](https://github.com/meta/muse-gadget-sdk/pull/1048). These changes help developers distinguish software-side capture loss from device overflow and server-side suppression.
+In the Muse Linux client, the microphone statistics could show zero seconds muted even when the client had discarded microphone input during a hold. I added a [separate counter for that discarded audio](https://github.com/meta/muse-gadget-sdk/pull/1002). I also [fixed a race in the capture queue](https://github.com/meta/muse-gadget-sdk/pull/983) that could drop an extra 40 ms of sound, and [made otherwise silent capture-queue loss observable](https://github.com/meta/muse-gadget-sdk/pull/1048). These changes help developers distinguish software-side capture loss from device overflow and server-side suppression. On the receiving side, I added [PCM diagnostics for silent voice calls](https://github.com/meta/muse-gadget-sdk/pull/1055) and [fixed an Opus receive-path defect](https://github.com/meta/muse-gadget-sdk/pull/1061) that could replace real audio with unnecessary concealment audio.
 
 ### Where did the text go?
 
-A terminal editor could silently remove a Japanese full-width space or a non-breaking space. [Unicode space separators are now preserved](https://github.com/meta/muse-gadget-sdk/pull/1041). [Editing combining marks](https://github.com/meta/muse-gadget-sdk/pull/1004) and [cursor movement around wide characters](https://github.com/meta/muse-gadget-sdk/pull/1008) also became more reliable. The work addresses concrete ways that multilingual text can be lost or corrupted before reaching a model.
+A terminal editor could silently remove a Japanese full-width space or a non-breaking space. [Unicode space separators are now preserved](https://github.com/meta/muse-gadget-sdk/pull/1041). [Editing combining marks](https://github.com/meta/muse-gadget-sdk/pull/1004) and [cursor movement around wide characters](https://github.com/meta/muse-gadget-sdk/pull/1008) also became more reliable. I also [preserved Unicode join controls](https://github.com/meta/muse-gadget-sdk/pull/1049), important for Persian, Indic scripts and joined emoji, and [prevented message submission from trimming meaningful whitespace](https://github.com/meta/muse-gadget-sdk/pull/1051). The work addresses concrete ways that multilingual text can be lost or corrupted before reaching a model.
 
 <details>
-<summary>View all 30 merged upstream pull requests</summary>
+<summary>View all 36 merged upstream pull requests</summary>
 
 **Meta Muse Gadget SDK**
 
@@ -82,6 +82,12 @@ A terminal editor could silently remove a Japanese full-width space or a non-bre
 | [#1012](https://github.com/meta/muse-gadget-sdk/pull/1012) | Allow full-duplex video calls to stop while microphone input remains buffered, keeping half-duplex processing unchanged. |
 | [#1041](https://github.com/meta/muse-gadget-sdk/pull/1041) | Preserve Unicode space separators in terminal input, including Japanese full-width and non-breaking spaces. |
 | [#1048](https://github.com/meta/muse-gadget-sdk/pull/1048) | Report skipped live microphone buffers between consecutive reads, distinguishing capture-queue loss from other sources of audio suppression. |
+| [#1049](https://github.com/meta/muse-gadget-sdk/pull/1049) | Preserve zero-width joiner and non-joiner in terminal chat, preventing silent changes to Persian and Indic text and joined emoji. |
+| [#1051](https://github.com/meta/muse-gadget-sdk/pull/1051) | Preserve leading and trailing message whitespace (including code indentation and Unicode spaces) when submitting terminal chat messages. |
+| [#1055](https://github.com/meta/muse-gadget-sdk/pull/1055) | Summarize received, all-zero and queued voice downlink PCM in debug logs, making silent audio easier to diagnose without recording samples or transcripts. |
+| [#1061](https://github.com/meta/muse-gadget-sdk/pull/1061) | Skip padding-only RTP in Opus reception so empty media payloads do not generate spurious concealment audio or cause valid audio packets to be discarded. |
+| [#1063](https://github.com/meta/muse-gadget-sdk/pull/1063) | Reject incomplete PCM16 samples in finite WAV data instead of silently truncating them, without overwriting existing output. |
+| [#1068](https://github.com/meta/muse-gadget-sdk/pull/1068) | Distinguish an unestablished media connection, no valid video RTP, and received packets without a complete video frame in Linux call reports. |
 
 **Apple MLX**
 
