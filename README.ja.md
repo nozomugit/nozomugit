@@ -36,9 +36,9 @@
 
 ## オープンソースへの貢献
 
-**本家OSSへのマージ済みプルリクエストは計30件** · [Meta Muse Gadget SDK（29件）](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX（1件）](https://github.com/ml-explore/mlx/pull/5179)
+**2つの本家OSSへのマージ済みプルリクエストは計36件** · [Meta Muse Gadget SDK（35件）](https://github.com/meta/muse-gadget-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Anozomugit) · [Apple MLX（1件）](https://github.com/ml-explore/mlx/pull/5179)
 
-**Meta Muse Gadget SDKの累計コミット数で第5位** · [29コミット](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)（2027年1月1日・日本時間のGitHub Insights。全期間、マージコミットを除く）。PR件数には未マージのPRや自身のリポジトリを含めていません。
+**Meta Muse Gadget SDKの累計コミット数で第5位** · [35コミット](https://github.com/meta/muse-gadget-sdk/graphs/contributors?all=1)（2027年1月2日・日本時間のGitHub Insights。全期間、マージコミットを除く）。PR件数には未マージのPRや自身のリポジトリを含めていません。
 
 OSSでは、気づかれないデータ欠落を可視化すること、多言語の入力を保つこと、ソフトウェアの信頼性を高めることを重視しています。AIを活用した開発でも、不具合の再現と回帰テストを行い、変更と検証の内容をリンク先のPRに記録しています。
 
@@ -46,14 +46,14 @@ OSSでは、気づかれないデータ欠落を可視化すること、多言�
 
 鈴虫の作品では、会場とZoomで聞こえる音の違いを体験してもらいました。コードを書くときは、その違いが生まれる処理を一つずつたどります。
 
-MuseのLinux版では、通話の保留中にマイク入力が破棄されても、音量の閾値によるミュート時間は「0秒」と表示されることがあります。そこで、[送信前に破棄された音声の長さを別に計測できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1002)。また、[マイク入力の処理が重なると余分に40ミリ秒の音が欠ける不具合](https://github.com/meta/muse-gadget-sdk/pull/983)を修正し、[マイク入力キューで発生した音声欠落も検知できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1048)。これにより、ソフトウェア内部の欠落と、デバイス側のオーバーフローやサーバー側の抑制を切り分ける手がかりが得られます。
+MuseのLinux版では、通話の保留中にマイク入力が破棄されても、音量の閾値によるミュート時間は「0秒」と表示されることがあります。そこで、[送信前に破棄された音声の長さを別に計測できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1002)。また、[マイク入力の処理が重なると余分に40ミリ秒の音が欠ける不具合](https://github.com/meta/muse-gadget-sdk/pull/983)を修正し、[マイク入力キューで発生した音声欠落も検知できるようにしました](https://github.com/meta/muse-gadget-sdk/pull/1048)。これにより、ソフトウェア内部の欠落と、デバイス側のオーバーフローやサーバー側の抑制を切り分ける手がかりが得られます。受信側でも、[無音の原因を切り分けるPCM診断](https://github.com/meta/muse-gadget-sdk/pull/1055)を追加し、[正常な音声が不要な補間音声に置き換わる可能性のあるOpus受信処理](https://github.com/meta/muse-gadget-sdk/pull/1061)を修正しました。
 
 ### 文字はどこで消えたのか
 
-端末の入力処理では、日本語の全角空白や改行禁止スペースが通知なしに消えることがありました。[Unicodeの空白文字を保持する修正](https://github.com/meta/muse-gadget-sdk/pull/1041)に加え、[結合文字を壊さない編集操作](https://github.com/meta/muse-gadget-sdk/pull/1004)や[全角文字と空白が混在する場合のカーソル移動](https://github.com/meta/muse-gadget-sdk/pull/1008)も改善しました。モデルに届く前の処理で、多言語のテキストが意図せず欠落・変形する問題への具体的な取り組みです。
+端末の入力処理では、日本語の全角空白や改行禁止スペースが通知なしに消えることがありました。[Unicodeの空白文字を保持する修正](https://github.com/meta/muse-gadget-sdk/pull/1041)に加え、[結合文字を壊さない編集操作](https://github.com/meta/muse-gadget-sdk/pull/1004)や[全角文字と空白が混在する場合のカーソル移動](https://github.com/meta/muse-gadget-sdk/pull/1008)も改善しました。さらに、ペルシア語やインド系文字、結合絵文字に重要な[Unicodeの結合制御文字を保持](https://github.com/meta/muse-gadget-sdk/pull/1049)し、[送信時に意味のある空白が削られる問題](https://github.com/meta/muse-gadget-sdk/pull/1051)を修正しました。モデルに届く前の処理で、多言語のテキストが意図せず欠落・変形する問題への具体的な取り組みです。
 
 <details>
-<summary>マージされた30件の詳細を見る</summary>
+<summary>マージされた36件の詳細を見る</summary>
 
 **Meta Muse Gadget SDK**
 
@@ -82,6 +82,12 @@ MuseのLinux版では、通話の保留中にマイク入力が破棄されて�
 | [#1012](https://github.com/meta/muse-gadget-sdk/pull/1012) | マイク入力のバッファが残っていても全二重ビデオ通話を停止できるようにする。半二重処理は維持する。 |
 | [#1041](https://github.com/meta/muse-gadget-sdk/pull/1041) | 日本語の全角空白や改行禁止スペースを含むUnicode空白文字を、端末入力時に保持する。 |
 | [#1048](https://github.com/meta/muse-gadget-sdk/pull/1048) | 連続した読み取りの間に破棄されたマイク入力バッファを報告し、キュー由来の欠落と他の音声抑制を区別できるようにする。 |
+| [#1049](https://github.com/meta/muse-gadget-sdk/pull/1049) | 端末チャットでゼロ幅結合子・非結合子を保持し、ペルシア語・インド系文字や結合絵文字が通知なく変わるのを防ぐ。 |
+| [#1051](https://github.com/meta/muse-gadget-sdk/pull/1051) | 端末チャットの送信時にコードのインデントやUnicode空白を含む行頭・行末の空白を保持する。 |
+| [#1055](https://github.com/meta/muse-gadget-sdk/pull/1055) | デバッグログに受信音声・全ゼロ音声・再生キューに入ったPCMの量を集計し、音声サンプルや文字起こしを記録せずに無音の原因を切り分けやすくする。 |
+| [#1061](https://github.com/meta/muse-gadget-sdk/pull/1061) | Opus受信時にパディングのみのRTPパケットを除外し、不要な補間音声が生成されたり正常な音声パケットが破棄されたりするのを防ぐ。 |
+| [#1063](https://github.com/meta/muse-gadget-sdk/pull/1063) | 有限長WAVデータの不完全なPCM16サンプルを黙って切り捨てず、既存の出力ファイルを上書きせずにエラーを通知する。 |
+| [#1068](https://github.com/meta/muse-gadget-sdk/pull/1068) | Linuxのビデオ通話の終了時に、メディア接続未確立・有効な映像RTP未受信・受信済みだがフレーム未完成の3状態を区別して報告する。 |
 
 **Apple MLX**
 
